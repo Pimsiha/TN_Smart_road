@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Tamil Nadu Smart Road Project",
+  "description": "An AI-powered infrastructure management and traffic advisory platform for Tamil Nadu, featuring signal prediction, bus tracking, and road damage assessment.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
